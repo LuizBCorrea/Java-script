@@ -1,0 +1,58 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+#indicador {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+button {
+    width: 100px;
+    height: 50px;
+    padding: 15px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    
+}
+
+#ligar {
+    background-color: green;
+    color: white;
+}
+
+#ligar:hover {
+    border: 2px solid green ;
+    color: green;
+    background-color: white;
+}
+
+#alternar {
+    background-color: blue;
+    color: white;
+}
+
+#alternar:hover {
+    background-color: white;
+    color: blue;
+    border: 2px solid blue;
+}
+
+#desligar {
+    background-color: red;
+    color: white;
+}
+
+#desligar:hover {
+    border: 2px solid red;
+    color: red;
+    background-color: white;
+}

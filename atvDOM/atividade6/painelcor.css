@@ -1,0 +1,66 @@
+#caixa {
+    width: 150px;
+    height: 150px;
+    background-color: gray;
+    margin: 25px auto;
+    border-radius: 15px;
+}
+
+#botoes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button{
+    width: 100px;
+    height: 50px;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    cursor:pointer
+}
+
+#azul{
+    background-color: blue;
+    color: white;
+}
+
+#azul:hover{
+    background-color: white;
+    border: 2px solid blue;
+    color: blue;
+}
+
+#verde{
+    background-color: green;
+    color: white;
+}
+
+#verde:hover{
+    background-color: white;
+    border: 2px solid green;
+    color: green;
+}
+
+
+#vermelho{
+    background-color: red;
+    color: white;
+}
+
+#vermelho:hover{
+    background-color: white;
+    color: red;
+    border: 2px solid red;
+}
+
+#restaurar:hover{
+background-color: white;
+border: 2px solid black;
+}
+
+#status{
+    text-align: center;
+}
+
